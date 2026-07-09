@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+      <div class="container">
+    <h1>Fake Store API</h1>
+
+    <div class="form">
+      <h2>Добавить товар (POST)</h2>
+
+      <input type="text" id="title" placeholder="Название товара" />
+      <input type="number" id="price" placeholder="Цена" />
+      <textarea id="description" placeholder="Описание товара"></textarea>
+      <input type="text" id="category" placeholder="Категория" />
+      <input type="text" id="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" placeholder="Ссылка на картинку" />
+
+      <button id="addProductBtn">Добавить товар</button>
+
+      <p id="message" class="message"></p>
+    </div>
+
+    <h2>Список товаров (GET)</h2>
+    <div class="products" id="products"></div>
+  </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
